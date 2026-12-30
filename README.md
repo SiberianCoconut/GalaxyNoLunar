@@ -1,6 +1,6 @@
 # GalaxyNoLunar
 
-一个面向中文区 One UI 设备的锁屏农历隐藏工具，通过 Shizuku / ADB 调整目标包的应用区域设置（`cmd locale set-app-locales`）来实现隐藏效果。
+一个面向中文区 One UI 设备的锁屏农历隐藏工具，通过 Shizuku / ADB 调整目标包的应用区域设置（`cmd locale set-app-locales`）来实现隐藏效果，不影响其它APP的语言设置。
 
 > 说明：非官方三星应用，不保证在所有 One UI 版本或系统更新后长期有效。本项目代码与工程实现完全由 DeepSeek Harness (dsh) 开发，本人仅负责 UI 设计。
 
